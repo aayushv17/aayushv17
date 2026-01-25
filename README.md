@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @aayushv17
 - 👀 I’m interested in ... Coding , Anime . AI Tools 
-- 🌱 I’m currently learning ... C++
+- 🌱 I’m currently learning ... 
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ... insta-@aayush4sure
 - 😄 Pronouns: ... he/him
